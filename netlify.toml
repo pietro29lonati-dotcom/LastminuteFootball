@@ -1,0 +1,5 @@
+"$schema" = "https://open-api.netlify.com/netlify.schema.json"
+
+# Static site: the finished files live in root/ and there is no build step.
+[build]
+  publish = "root"
